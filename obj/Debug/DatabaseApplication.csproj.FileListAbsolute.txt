@@ -1,0 +1,38 @@
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.AssemblyReference.cache
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.SuggestedBindingRedirects.cache
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.Form1.resources
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.Properties.Resources.resources
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.GenerateResource.cache
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.CoreCompileInputs.cache
+D:\B.sc(IT)\Windows Application\DatabaseApplication\bin\Debug\University.mdf
+D:\B.sc(IT)\Windows Application\DatabaseApplication\bin\Debug\University_log.ldf
+D:\B.sc(IT)\Windows Application\DatabaseApplication\bin\Debug\DatabaseApplication.exe.config
+D:\B.sc(IT)\Windows Application\DatabaseApplication\bin\Debug\DatabaseApplication.exe
+D:\B.sc(IT)\Windows Application\DatabaseApplication\bin\Debug\DatabaseApplication.pdb
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.exe
+D:\B.sc(IT)\Windows Application\DatabaseApplication\obj\Debug\DatabaseApplication.pdb
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\bin\Debug\University.mdf
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\bin\Debug\University_log.ldf
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\bin\Debug\DatabaseApplication.exe.config
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\bin\Debug\DatabaseApplication.exe
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\bin\Debug\DatabaseApplication.pdb
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.AssemblyReference.cache
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.Form1.resources
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.Properties.Resources.resources
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.GenerateResource.cache
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.CoreCompileInputs.cache
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.exe
+C:\Users\DC\OneDrive\Desktop\DatabaseApplication\obj\Debug\DatabaseApplication.pdb
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\bin\Debug\University.mdf
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\bin\Debug\University_log.ldf
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\bin\Debug\DatabaseApplication.exe.config
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\bin\Debug\DatabaseApplication.exe
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\bin\Debug\DatabaseApplication.pdb
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.AssemblyReference.cache
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.exe.config
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.Form1.resources
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.Properties.Resources.resources
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.GenerateResource.cache
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.csproj.CoreCompileInputs.cache
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.exe
+D:\CLG\BSC.IT\clg file\clg file\DatabaseApplication\obj\Debug\DatabaseApplication.pdb
